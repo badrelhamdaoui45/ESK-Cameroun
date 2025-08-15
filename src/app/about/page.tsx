@@ -3,6 +3,31 @@ import { PageHeader } from '@/components/page-header';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Users, Target, Heart } from 'lucide-react';
 
+const teamMembers = [
+  {
+    name: "Dr. Marie Dupont",
+    role: "President & Founder",
+    image: "https://placehold.co/200x200.png",
+    hint: "woman portrait professional",
+    bio: "Passionate about youth empowerment, Dr. Dupont founded EXCELLES with the vision of creating a brighter future for Cameroon's children through education and culture.",
+  },
+  {
+    name: "Jean-Paul Nkou",
+    role: "Director of Agriculture",
+    image: "https://placehold.co/200x200.png",
+    hint: "man portrait professional",
+    bio: "An expert in sustainable farming, Jean-Paul leads our agricultural initiatives, teaching young people how to cultivate the land and secure their future.",
+  },
+  {
+    name: "Aïcha Bello",
+    role: "Arts & Culture Coordinator",
+    image: "https://placehold.co/200x200.png",
+    hint: "woman portrait artist",
+    bio: "Aïcha is a celebrated artist who inspires creativity and cultural pride through our arts programs, helping students discover their unique talents.",
+  },
+];
+
+
 export default function AboutPage() {
   return (
     <div className="fade-in">
@@ -69,6 +94,30 @@ export default function AboutPage() {
                 <p className="text-muted-foreground">We operate with transparency and a deep respect for the culture and people we serve.</p>
               </CardContent>
             </Card>
+          </div>
+        </div>
+
+        <div className="mt-24">
+          <h2 className="font-headline text-3xl text-center text-primary mb-12">Meet the Team</h2>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-center">
+            {teamMembers.map((member) => (
+              <Card key={member.name} className="text-center shadow-lg transform transition-transform duration-300 hover:scale-105">
+                <CardContent className="p-6">
+                  <div className="relative w-32 h-32 mx-auto mb-4">
+                    <Image
+                      src={member.image}
+                      alt={`Portrait of ${member.name}`}
+                      data-ai-hint={member.hint}
+                      fill
+                      className="rounded-full object-cover border-4 border-secondary"
+                    />
+                  </div>
+                  <h3 className="font-headline text-xl text-foreground">{member.name}</h3>
+                  <p className="text-primary font-semibold">{member.role}</p>
+                  <p className="text-muted-foreground mt-2 text-sm">{member.bio}</p>
+                </CardContent>
+              </Card>
+            ))}
           </div>
         </div>
         
