@@ -38,9 +38,9 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative h-[60vh] md:h-[80vh] w-full flex items-center justify-center text-center text-white">
         <Image
-          src="https://images.unsplash.com/photo-1694286080313-f87202a04452?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYW1lcm91biUyMGNoaWxkJTIwZm9vZHxlbnwwfHx8fDE3NTUyNTc1MzV8MA&ixlib=rb-4.1.0&q=80&w=1080"
+          src="https://images.unsplash.com/photo-1627843224559-826049a84618?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYW1lcm91biUyMGtpZHMlMjBlYXRpbmd8ZW58MHx8fHwxNzU1NDAxOTc0fDA&ixlib=rb-4.1.0&q=80&w=1080"
           alt="Children from Cameroon eating food"
-          data-ai-hint="cameroon children food"
+          data-ai-hint="cameroon kids eating food"
           fill
           className="object-cover"
           priority
@@ -152,7 +152,7 @@ export default function Home() {
             Your support can provide a child with the tools they need to build a successful future.
           </p>
           <Button asChild size="lg" className="mt-8 bg-accent hover:bg-accent/90 text-accent-foreground font-bold">
-            <Link href="https://www.paypal.com" target="_blank" rel="noopener noreferrer">
+            <Link href="/donate">
               Donate Now
             </Link>
           </Button>

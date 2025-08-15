@@ -14,6 +14,7 @@ const navLinks = [
   { href: '/about', label: 'About Us' },
   { href: '/blog', label: 'Blog' },
   { href: '/contact', label: 'Contact' },
+  { href: '/donate', label: 'Donate' },
 ];
 
 export default function Header() {
@@ -43,7 +44,7 @@ export default function Header() {
         </nav>
         <div className="hidden md:block">
           <Button asChild className="bg-accent hover:bg-accent/90 text-accent-foreground">
-            <Link href="https://www.paypal.com" target="_blank" rel="noopener noreferrer">
+            <Link href="/donate">
               <Heart className="mr-2 h-4 w-4" /> Donate
             </Link>
           </Button>
@@ -81,7 +82,7 @@ export default function Header() {
                 </nav>
                 <div className="mt-auto p-6">
                     <Button asChild className="w-full bg-accent hover:bg-accent/90 text-accent-foreground" size="lg">
-                        <Link href="https://www.paypal.com" target="_blank" rel="noopener noreferrer">
+                        <Link href="/donate">
                             <Heart className="mr-2 h-4 w-4" /> Donate
                         </Link>
                     </Button>
