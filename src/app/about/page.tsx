@@ -5,23 +5,23 @@ import { Users, Target, Heart } from 'lucide-react';
 
 const teamMembers = [
   {
-    name: "Dr. Marie Dupont",
+    name: "Dr. Nathan Lalande",
     role: "President & Founder",
-    image: "/images/marie-dupont.png", // Using a local image
+    image: "/images/de.jpeg", // Using a local image
     hint: "woman portrait professional",
-    bio: "Passionate about youth empowerment, Dr. Dupont founded EXCELLES with the vision of creating a brighter future for Cameroon's children through education and culture.",
+    bio: "Passionate about youth empowerment, Dr. Nathan Lalande founded EXCELLES with the vision of creating a brighter future for Cameroon's children through education and culture.",
   },
   {
-    name: "Jean-Paul Nkou",
+    name: "Adolphe Morin",
     role: "Director of Agriculture",
-    image: "https://placehold.co/200x200.png",
+    image: "/images/fr.jpg",
     hint: "man portrait professional",
     bio: "An expert in sustainable farming, Jean-Paul leads our agricultural initiatives, teaching young people how to cultivate the land and secure their future.",
   },
   {
-    name: "Aïcha Bello",
+    name: "Ignace Chardin",
     role: "Arts & Culture Coordinator",
-    image: "https://placehold.co/200x200.png",
+    image: "/images/marie-dupont.png",
     hint: "woman portrait artist",
     bio: "Aïcha is a celebrated artist who inspires creativity and cultural pride through our arts programs, helping students discover their unique talents.",
   },

@@ -58,7 +58,7 @@ export default function Footer() {
                 <li className="flex items-center">
                     <FileText className="h-4 w-4 mr-2 shrink-0" />
                     <Link href="/documents" className="hover:text-primary">
-                        Our Documents
+                        Document Library
                     </Link>
                 </li>
              </ul>
