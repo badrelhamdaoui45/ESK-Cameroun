@@ -17,7 +17,7 @@ const blogPosts = [
   {
     title: 'The Harvest of Knowledge: Modern Agriculture for a Sustainable Future',
     category: 'Agriculture',
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://images.unsplash.com/photo-1694286080313-f87202a04452?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYW1lcm91biUyMGNoaWxkJTIwZm9vZHxlbnwwfHx8fDE3NTUyNTc1MzV8MA&ixlib=rb-4.1.0&q=80&w=1080',
     hint: 'youth farming',
     excerpt: 'Exploring innovative agricultural practices that empower communities and ensure food security for generations to come.',
     slug: '/blog/post-2',
