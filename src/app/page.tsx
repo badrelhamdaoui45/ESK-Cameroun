@@ -25,7 +25,7 @@ const blogPosts = [
   {
     title: 'Our Rich Heritage: Preserving Cameroonian Culture',
     category: 'Culture',
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://images.unsplash.com/photo-1694286068158-836b3aec0599?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMnx8Y2FtZXJvdW4lMjBjaGlsZCUyMGZvb2R8ZW58MHx8fHwxNzU1MjU3NTM1fDA&ixlib=rb-4.1.0&q=80&w=1080',
     hint: 'cultural dance',
     excerpt: 'A look into our efforts to celebrate and pass on the vibrant traditions and cultural heritage of Cameroon to the youth.',
     slug: '/blog/post-3',
