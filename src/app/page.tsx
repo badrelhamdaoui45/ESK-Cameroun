@@ -9,7 +9,7 @@ const blogPosts = [
   {
     title: 'Cultivating Creativity: The Role of Arts in Youth Education',
     category: 'Arts',
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://images.unsplash.com/photo-1615150351337-6abb234dc10f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYW1lcm91biUyMGNoaWxkfGVufDB8fHx8MTc1NTI1NzM1OXww&ixlib=rb-4.1.0&q=80&w=1080',
     hint: 'children painting',
     excerpt: 'Discover how artistic expression can unlock potential and foster critical thinking skills in young minds.',
     slug: '/blog/post-1',
