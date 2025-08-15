@@ -17,9 +17,9 @@ export default function DonatePage() {
         <div className="mt-16 grid lg:grid-cols-2 gap-12 items-center">
           <div className="relative aspect-video rounded-lg overflow-hidden shadow-xl">
             <Image
-              src="https://images.unsplash.com/photo-1618218169123-c96167c1429e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYW1lcm9vbmlhbiUyMGNoaWxkcmVuJTIwaGFwcHl8ZW58MHx8fHwxNzU1NDAzNTg3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+              src="https://images.unsplash.com/photo-1523396140703-e5bdad4e5dea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYW1lcm91biUyMGNoaWxkJTIwcmVhZCUyMGJvb2t8ZW58MHx8fHwxNzU1Mjg1MTQ3fDA&ixlib=rb-4.1.0&q=80&w=1080"
               alt="Happy children in Cameroon"
-              data-ai-hint="cameroon children happy"
+              data-ai-hint="cameroon child reading"
               fill
               className="object-cover"
             />
