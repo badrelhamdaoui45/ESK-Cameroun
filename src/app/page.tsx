@@ -38,9 +38,9 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative h-[60vh] md:h-[80vh] w-full flex items-center justify-center text-center text-white">
         <Image
-          src="https://placehold.co/1600x900.png"
-          alt="Children from Cameroon smiling"
-          data-ai-hint="cameroon landscape youth"
+          src="https://images.unsplash.com/photo-1694286080313-f87202a04452?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYW1lcm91biUyMGNoaWxkJTIwZm9vZHxlbnwwfHx8fDE3NTUyNTc1MzV8MA&ixlib=rb-4.1.0&q=80&w=1080"
+          alt="Children from Cameroon eating food"
+          data-ai-hint="cameroon children food"
           fill
           className="object-cover"
           priority
