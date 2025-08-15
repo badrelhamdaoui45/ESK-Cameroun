@@ -1,12 +1,12 @@
 import Link from 'next/link';
 import { Logo } from '@/components/icons/logo';
-import { Mail, Phone, MapPin, Twitter, Facebook, Instagram } from 'lucide-react';
+import { Mail, Phone, MapPin, Twitter, Facebook, Instagram, FileText } from 'lucide-react';
 
 export default function Footer() {
   return (
     <footer className="bg-secondary">
       <div className="container mx-auto px-4 md:px-6 py-12">
-        <div className="grid gap-8 md:grid-cols-3">
+        <div className="grid gap-8 md:grid-cols-4">
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2">
               <Logo className="h-10 w-10 text-primary" />
@@ -51,6 +51,17 @@ export default function Footer() {
               <li>SIRET: 904 433 190 00025</li>
               <li>N°RNA: W751 261 957</li>
             </ul>
+          </div>
+          <div className="space-y-4">
+            <h4 className="font-headline text-lg font-semibold text-primary">Transparency</h4>
+             <ul className="space-y-2 text-sm text-muted-foreground">
+                <li className="flex items-center">
+                    <FileText className="h-4 w-4 mr-2 shrink-0" />
+                    <Link href="/documents" className="hover:text-primary">
+                        Our Documents
+                    </Link>
+                </li>
+             </ul>
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-6 text-center text-sm text-muted-foreground">
