@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Logo } from '@/components/icons/logo';
-import { Mail, Phone, MapPin, Twitter, Facebook, Instagram, FileText } from 'lucide-react';
+import { Mail, Phone, MapPin, Twitter, Facebook, Instagram, FileText, ExternalLink } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -60,6 +60,12 @@ export default function Footer() {
                     <Link href="/documents" className="hover:text-primary">
                         Document Library
                     </Link>
+                </li>
+                <li className="flex items-center">
+                    <ExternalLink className="h-4 w-4 mr-2 shrink-0" />
+                    <a href="https://annuaire-entreprises.data.gouv.fr/entreprise/excelles-smart-kids-cameroun-904433190" target="_blank" rel="noopener noreferrer" className="hover:text-primary">
+                        Official Directory Listing
+                    </a>
                 </li>
              </ul>
           </div>
