@@ -142,9 +142,9 @@ export default function ContactPage() {
             </div>
             <div className="relative aspect-video rounded-lg overflow-hidden shadow-lg">
                 <Image
-                    src="https://placehold.co/800x450.png"
-                    alt="Map of Paris showing the location of the association"
-                    data-ai-hint="paris street map"
+                    src="https://images.unsplash.com/photo-1738770513000-96a8f893024d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYW1lcm91biUyMGtpZHxlbnwwfHx8fDE3NTUyODUwODl8MA&ixlib=rb-4.1.0&q=80&w=1080"
+                    alt="A child from Cameroon"
+                    data-ai-hint="cameroon kid"
                     fill
                     className="object-cover"
                 />
