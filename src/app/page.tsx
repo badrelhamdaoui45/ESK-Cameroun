@@ -32,13 +32,6 @@ const blogPosts = [
   },
 ];
 
-const galleryImages = [
-  { src: 'https://placehold.co/600x400.png', alt: 'Youth participating in an art class', hint: 'arts education' },
-  { src: 'https://placehold.co/600x400.png', alt: 'Children learning about farming techniques', hint: 'agriculture lesson' },
-  { src: 'https://placehold.co/600x400.png', alt: 'A cultural dance performance by students', hint: 'cameroon dance' },
-  { src: 'https://placehold.co/600x400.png', alt: 'A young girl proudly displaying her painting', hint: 'child artist' },
-];
-
 export default function Home() {
   return (
     <div className="space-y-16 md:space-y-24">
@@ -110,34 +103,6 @@ export default function Home() {
               <p>Equipping youth with sustainable farming skills for food security and economic empowerment.</p>
             </CardContent>
           </Card>
-        </div>
-      </section>
-
-      {/* Gallery Preview Section */}
-      <section id="gallery" className="container mx-auto px-4 md:px-6">
-        <div className="text-center max-w-3xl mx-auto">
-          <h2 className="font-headline text-3xl md:text-4xl text-primary">Moments of Impact</h2>
-          <p className="mt-4 text-lg text-muted-foreground">
-            A glimpse into the lives we're touching and the futures we're building together.
-          </p>
-        </div>
-        <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4">
-          {galleryImages.map((image, index) => (
-            <div key={index} className="relative aspect-square rounded-lg overflow-hidden shadow-lg group">
-              <Image
-                src={image.src}
-                alt={image.alt}
-                data-ai-hint={image.hint}
-                fill
-                className="object-cover transition-transform duration-300 group-hover:scale-105"
-              />
-            </div>
-          ))}
-        </div>
-        <div className="text-center mt-8">
-          <Button asChild variant="outline">
-            <Link href="/gallery">View Full Gallery <ArrowRight className="ml-2 h-4 w-4" /></Link>
-          </Button>
         </div>
       </section>
 
