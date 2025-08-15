@@ -7,7 +7,7 @@ const teamMembers = [
   {
     name: "Dr. Marie Dupont",
     role: "President & Founder",
-    image: "https://placehold.co/200x200.png",
+    image: "/images/marie-dupont.png", // Using a local image
     hint: "woman portrait professional",
     bio: "Passionate about youth empowerment, Dr. Dupont founded EXCELLES with the vision of creating a brighter future for Cameroon's children through education and culture.",
   },
