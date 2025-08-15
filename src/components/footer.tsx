@@ -10,7 +10,7 @@ export default function Footer() {
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2">
               <Logo className="h-10 w-10 text-primary" />
-              <span className="font-headline text-2xl font-bold text-primary">EXCELLES SMART KIDS CAMEROUN</span>
+              <span className="font-headline text-2xl font-bold text-primary">EXCELLES</span>
             </Link>
             <p className="text-sm text-muted-foreground">
               Promoting the development and education of Cameroonian youth through arts, culture, and agriculture.

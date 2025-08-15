@@ -5,7 +5,7 @@ import Footer from '@/components/footer';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'ESK Cameroun',
+  title: 'EXCELLES',
   description: 'Promoting youth development in Cameroon through arts, culture, and agriculture.',
 };
 

@@ -26,7 +26,7 @@ export default function Header() {
       <div className="container flex h-16 max-w-screen-2xl items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
           <Logo className="h-8 w-8 text-primary" />
-          <span className="font-headline text-xl font-bold text-primary">ESK Cameroun</span>
+          <span className="font-headline text-xl font-bold text-primary">EXCELLES</span>
         </Link>
         <nav className="hidden md:flex items-center gap-6">
           {navLinks.map((link) => (
@@ -62,7 +62,7 @@ export default function Header() {
                 <div className="p-6">
                     <Link href="/" className="flex items-center gap-2" onClick={() => setMenuOpen(false)}>
                         <Logo className="h-8 w-8 text-primary" />
-                        <span className="font-headline text-xl font-bold text-primary">ESK Cameroun</span>
+                        <span className="font-headline text-xl font-bold text-primary">EXCELLES</span>
                     </Link>
                 </div>
                 <nav className="flex flex-col p-6 space-y-4 text-lg">

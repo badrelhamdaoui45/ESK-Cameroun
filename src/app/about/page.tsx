@@ -8,7 +8,7 @@ export default function AboutPage() {
     <div className="fade-in">
       <div className="container mx-auto px-4 md:px-6 py-16 md:py-24">
         <PageHeader
-          title="About ESK Cameroun"
+          title="About EXCELLES"
           description="Learn about our mission to empower the next generation of Cameroonian leaders, artists, and innovators."
         />
 
